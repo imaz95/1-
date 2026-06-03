@@ -1,0 +1,109 @@
+/* إعدادات الخطوط والألوان العامة */
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+/* تصميم شبكة الأيام الـ 30 */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.day-box {
+    aspect-ratio: 1;
+    background: #edf2f7;
+    border: 2px dashed #cbd5e0;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #a0aec0;
+    transition: all 0.3s ease;
+}
+
+/* شكل اليوم المكتمل */
+.day-box.completed {
+    background: #48bb78;
+    color: white;
+    border-style: solid;
+    border-color: #38a169;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(72, 187, 120, 0.3);
+}
+
+/* منطقة المدخلات والذكاء الاصطناعي */
+.ai-section {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+}
+
+textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e0;
+    font-size: 16px;
+    resize: none;
+    box-sizing: border-box;
+}
+
+button {
+    background: #4a90e2;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #357abd;
+}
+
+#ai-response {
+    margin-top: 15px;
+    padding: 10px;
+    background: #fff;
+    border-left: 4px solid #4a90e2;
+    border-radius: 4px;
+    color: #4a5568;
+    line-height: 1.6;
+}
+
+/* زر الشهادة */
+.cert-button {
+    background: #805ad5;
+    width: 100%;
+    margin-top: 20px;
+    display: none; /* يظهر فقط في النهاية */
+}
+
+.cert-button:hover {
+    background: #6b46c1;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحدي الـ 30 يوم تطوع</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🌟 تحدي 30 يوم تطوع 🌟</h1>
+            <p>سجل عملاً تطوعياً واحداً كل يوم، وعند اكتمال 30 يوماً ستحصل على شهادتك!</p>
+        </header>
+
+        <main>
+            <div class="grid" id="grid"></div>
+
+            <div class="ai-section">
+                <h3>🤖 رفيقك الذكي المحفز</h3>
+                <div class="input-group">
+                    <textarea id="volunteer-text" placeholder="اكتب ما أنجزته اليوم (مثلاً: أطعمت قطة، ساعدت جاري، نظفت الحديقة)..."></textarea>
+                    <button id="submit-btn" onclick="submitDay()">سجل إنجاز اليوم</button>
+                </div>
+                <div id="ai-response-container">
+                    <p id="ai-response">أهلاً بك يا بطل! أنا هنا لأسمع إنجازاتك وأشجعك.</p>
+                </div>
+            </div>
+
+            <div id="cert-area">
+                <button id="cert-btn" class="cert-button" onclick="generateCertificate()">🎓 تحميل شهادة الإنجاز</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
